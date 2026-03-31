@@ -1,0 +1,14 @@
+Z:\Facul\Cux\L1\bin\Debug\net8.0\CaosNaCantina.exe
+Z:\Facul\Cux\L1\bin\Debug\net8.0\CaosNaCantina.deps.json
+Z:\Facul\Cux\L1\bin\Debug\net8.0\CaosNaCantina.runtimeconfig.json
+Z:\Facul\Cux\L1\bin\Debug\net8.0\CaosNaCantina.dll
+Z:\Facul\Cux\L1\bin\Debug\net8.0\CaosNaCantina.pdb
+Z:\Facul\Cux\L1\obj\Debug\net8.0\CaosNaCantina.GeneratedMSBuildEditorConfig.editorconfig
+Z:\Facul\Cux\L1\obj\Debug\net8.0\CaosNaCantina.AssemblyInfoInputs.cache
+Z:\Facul\Cux\L1\obj\Debug\net8.0\CaosNaCantina.AssemblyInfo.cs
+Z:\Facul\Cux\L1\obj\Debug\net8.0\CaosNaCantina.csproj.CoreCompileInputs.cache
+Z:\Facul\Cux\L1\obj\Debug\net8.0\CaosNaCantina.dll
+Z:\Facul\Cux\L1\obj\Debug\net8.0\refint\CaosNaCantina.dll
+Z:\Facul\Cux\L1\obj\Debug\net8.0\CaosNaCantina.pdb
+Z:\Facul\Cux\L1\obj\Debug\net8.0\CaosNaCantina.genruntimeconfig.cache
+Z:\Facul\Cux\L1\obj\Debug\net8.0\ref\CaosNaCantina.dll
